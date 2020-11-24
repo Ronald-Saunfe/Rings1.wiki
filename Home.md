@@ -1,1 +1,1 @@
-Welcome to the Rings1 wiki!
+Welcome to the Rings
